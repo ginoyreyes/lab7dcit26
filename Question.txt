@@ -1,0 +1,7 @@
+Q1. What is the difference between Button and Pressable? When would you choose Pressable?
+- Button is basic and platform-styled with minimal options; Pressable is a customizable touch wrapper for custom styles, shapes, press states, and gestures like long press.
+Q2. When would you use FlatList instead of ScrollView?
+- Use FlatList for long lists—it virtualizes off-screen items to save memory and boost performance, whereas ScrollView renders everything upfront.
+
+Q3. Why does TextInput use onChangeText instead of onChange with event.target.value?
+- React Native has no browser DOM events like event.target.value, so onChangeText passes the updated text string directly for cleaner code.
